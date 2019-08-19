@@ -13,7 +13,7 @@
 => hãy viết làm sao để mặc định khi trang được load lên sẽ chọn tp hà nội 
 ### Tiếp tục trong form đó thêm 1 thẻ input giới tính với name là gener có type = radio với value lần lượt là 0 là nữ 1 là nam => hãy viết làm sao để mặc định khi trang được load lên sẽ chọn giới tính là nam
 
-
+### Bài 2
 ### => sau khi làm xong bài bên trên hãy 
 ### sử dụng 2 biến trong PHP là
 ### $location = 10; ( ví dụ id của hà nội là 10)
