@@ -1,1 +1,6 @@
-111
+###  phần mềm IDE lập trình PHP Storm ( PHP , Laravel )
+### https://www.jetbrains.com/phpstorm/download/other.html
+### Notepad ++
+### https://notepad-plus-plus.org/download/
+### GIT SCM quản lý source code 
+### https://git-scm.com/download/win
